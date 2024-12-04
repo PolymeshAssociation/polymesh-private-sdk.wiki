@@ -19,7 +19,7 @@ The legs in `pending` have not yet received a proof from the sender. For these t
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:159](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L159)
+[src/api/entities/ConfidentialTransaction/types.ts:159](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L159)
 
 ___
 
@@ -31,4 +31,4 @@ The legs referenced in `proved` will contain a proof for each asset. The receive
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:154](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L154)
+[src/api/entities/ConfidentialTransaction/types.ts:154](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L154)

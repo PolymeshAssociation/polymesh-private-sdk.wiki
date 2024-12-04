@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:112](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L112)
+[src/api/entities/ConfidentialTransaction/types.ts:112](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L112)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:113](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L113)
+[src/api/entities/ConfidentialTransaction/types.ts:113](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L113)

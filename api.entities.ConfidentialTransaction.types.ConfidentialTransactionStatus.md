@@ -20,7 +20,7 @@ Status of a confidential transaction
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:56](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L56)
+[src/api/entities/ConfidentialTransaction/types.ts:56](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L56)
 
 ___
 
@@ -30,7 +30,7 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:55](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L55)
+[src/api/entities/ConfidentialTransaction/types.ts:55](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L55)
 
 ___
 
@@ -40,4 +40,4 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:57](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L57)
+[src/api/entities/ConfidentialTransaction/types.ts:57](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L57)

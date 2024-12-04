@@ -29,4 +29,4 @@ Transactions to be exempted from inclusion/exclusion. This allows more granulari
 
 #### Defined in
 
-[src/types/index.ts:230](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/index.ts#L230)
+[src/types/index.ts:230](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/index.ts#L230)

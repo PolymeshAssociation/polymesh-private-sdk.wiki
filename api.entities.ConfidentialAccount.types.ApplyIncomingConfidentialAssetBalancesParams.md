@@ -19,7 +19,7 @@ Confidential Account (or the public key of the ElGamal key pair) to which any in
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:44](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L44)
+[src/api/entities/ConfidentialAccount/types.ts:44](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L44)
 
 ___
 
@@ -31,4 +31,4 @@ The maximum number of incoming balances to apply. Applies all incoming balances 
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:49](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L49)
+[src/api/entities/ConfidentialAccount/types.ts:49](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L49)

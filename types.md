@@ -695,7 +695,7 @@ Re-exports [ValidatorSetTx](../wiki/generated.types.ValidatorSetTx)
 
 #### Defined in
 
-[src/types/index.ts:205](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/index.ts#L205)
+[src/types/index.ts:205](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/index.ts#L205)
 
 ___
 
@@ -713,7 +713,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:214](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/index.ts#L214)
+[src/types/index.ts:214](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/index.ts#L214)
 
 ___
 
@@ -723,4 +723,4 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:76](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/index.ts#L76)
+[src/types/index.ts:76](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/index.ts#L76)

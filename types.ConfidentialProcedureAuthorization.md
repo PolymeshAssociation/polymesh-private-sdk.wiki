@@ -26,7 +26,7 @@ permissions specific to External Agent Identities. This value takes precedence o
 
 #### Defined in
 
-[src/types/index.ts:119](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/index.ts#L119)
+[src/types/index.ts:119](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/index.ts#L119)
 
 ___
 
@@ -39,7 +39,7 @@ general permissions that apply to both Secondary Key Accounts and External
 
 #### Defined in
 
-[src/types/index.ts:109](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/index.ts#L109)
+[src/types/index.ts:109](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/index.ts#L109)
 
 ___
 
@@ -49,7 +49,7 @@ ___
 
 #### Defined in
 
-[src/types/index.ts:120](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/index.ts#L120)
+[src/types/index.ts:120](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/index.ts#L120)
 
 ___
 
@@ -62,4 +62,4 @@ permissions specific to secondary Accounts. This value takes precedence over `pe
 
 #### Defined in
 
-[src/types/index.ts:114](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/index.ts#L114)
+[src/types/index.ts:114](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/index.ts#L114)

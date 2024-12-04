@@ -24,7 +24,7 @@ Create a confidential Asset
 
 #### Defined in
 
-[src/api/client/ConfidentialAssets.ts:53](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/ConfidentialAssets.ts#L53)
+[src/api/client/ConfidentialAssets.ts:53](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/ConfidentialAssets.ts#L53)
 
 ## Methods
 

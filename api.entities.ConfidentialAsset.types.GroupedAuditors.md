@@ -17,7 +17,7 @@
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:13](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L13)
+[src/api/entities/ConfidentialAsset/types.ts:13](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L13)
 
 ___
 
@@ -27,4 +27,4 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:14](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L14)
+[src/api/entities/ConfidentialAsset/types.ts:14](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L14)

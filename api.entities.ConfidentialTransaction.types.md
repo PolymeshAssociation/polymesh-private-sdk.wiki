@@ -40,7 +40,7 @@
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:120](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L120)
+[src/api/entities/ConfidentialTransaction/types.ts:120](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L120)
 
 ___
 
@@ -59,7 +59,7 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:86](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L86)
+[src/api/entities/ConfidentialTransaction/types.ts:86](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L86)
 
 ___
 
@@ -71,7 +71,7 @@ The confidential state for the leg. When the sender provides proof of funds, thi
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:42](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L42)
+[src/api/entities/ConfidentialTransaction/types.ts:42](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L42)
 
 ___
 
@@ -81,7 +81,7 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:49](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L49)
+[src/api/entities/ConfidentialTransaction/types.ts:49](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L49)
 
 ___
 
@@ -100,7 +100,7 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:143](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L143)
+[src/api/entities/ConfidentialTransaction/types.ts:143](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L143)
 
 ___
 
@@ -119,4 +119,4 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:131](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L131)
+[src/api/entities/ConfidentialTransaction/types.ts:131](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L131)

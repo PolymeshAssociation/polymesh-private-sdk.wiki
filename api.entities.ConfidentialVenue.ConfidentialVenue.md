@@ -40,7 +40,7 @@ Creates a Confidential Transaction in this Venue
 
 #### Defined in
 
-[src/api/entities/ConfidentialVenue/index.ts:195](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialVenue/index.ts#L195)
+[src/api/entities/ConfidentialVenue/index.ts:195](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialVenue/index.ts#L195)
 
 ___
 
@@ -57,7 +57,7 @@ Creates a batch of Confidential Transactions in this Venue
 
 #### Defined in
 
-[src/api/entities/ConfidentialVenue/index.ts:207](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialVenue/index.ts#L207)
+[src/api/entities/ConfidentialVenue/index.ts:207](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialVenue/index.ts#L207)
 
 ___
 
@@ -69,7 +69,7 @@ identifier number of the confidential Venue
 
 #### Defined in
 
-[src/api/entities/ConfidentialVenue/index.ts:46](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialVenue/index.ts#L46)
+[src/api/entities/ConfidentialVenue/index.ts:46](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialVenue/index.ts#L46)
 
 ## Methods
 

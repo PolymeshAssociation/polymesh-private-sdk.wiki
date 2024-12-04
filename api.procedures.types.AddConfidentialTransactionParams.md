@@ -19,7 +19,7 @@ array of Confidential Asset movements
 
 #### Defined in
 
-[src/api/procedures/types.ts:32](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/procedures/types.ts#L32)
+[src/api/procedures/types.ts:32](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/procedures/types.ts#L32)
 
 ___
 
@@ -31,4 +31,4 @@ an optional note to help differentiate transactions
 
 #### Defined in
 
-[src/api/procedures/types.ts:36](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/procedures/types.ts#L36)
+[src/api/procedures/types.ts:36](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/procedures/types.ts#L36)

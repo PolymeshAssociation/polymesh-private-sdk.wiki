@@ -20,7 +20,7 @@ list of auditors for the Confidential Asset. This is a list of Confidential Acco
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:25](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L25)
+[src/api/entities/ConfidentialAsset/types.ts:25](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L25)
 
 ___
 
@@ -32,7 +32,7 @@ custom data to be associated with the Confidential Asset
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:21](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L21)
+[src/api/entities/ConfidentialAsset/types.ts:21](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L21)
 
 ___
 
@@ -44,4 +44,4 @@ optional list of mediators for the Confidential Asset. This is a list of Identit
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:29](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L29)
+[src/api/entities/ConfidentialAsset/types.ts:29](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L29)

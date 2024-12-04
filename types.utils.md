@@ -28,7 +28,7 @@ Less strict version of `Parameters<T>`
 
 #### Defined in
 
-[src/types/utils/index.ts:30](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/utils/index.ts#L30)
+[src/types/utils/index.ts:30](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/utils/index.ts#L30)
 
 ___
 
@@ -47,7 +47,7 @@ Pick a single property from T and ensure it is defined
 
 #### Defined in
 
-[src/types/utils/index.ts:94](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/utils/index.ts#L94)
+[src/types/utils/index.ts:94](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/utils/index.ts#L94)
 
 ___
 
@@ -66,7 +66,7 @@ Recursively traverse a type and transform its Entity properties into their
 
 #### Defined in
 
-[src/types/utils/index.ts:36](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/utils/index.ts#L36)
+[src/types/utils/index.ts:36](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/utils/index.ts#L36)
 
 ___
 
@@ -85,7 +85,7 @@ Override T with the properties of R
 
 #### Defined in
 
-[src/types/utils/index.ts:77](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/utils/index.ts#L77)
+[src/types/utils/index.ts:77](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/utils/index.ts#L77)
 
 ___
 
@@ -101,7 +101,7 @@ ___
 
 #### Defined in
 
-[src/types/utils/index.ts:98](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/utils/index.ts#L98)
+[src/types/utils/index.ts:98](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/utils/index.ts#L98)
 
 ___
 
@@ -118,7 +118,7 @@ ___
 
 #### Defined in
 
-[src/types/utils/index.ts:103](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/utils/index.ts#L103)
+[src/types/utils/index.ts:103](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/utils/index.ts#L103)
 
 ___
 
@@ -137,4 +137,4 @@ Ensure a specific property of T is defined
 
 #### Defined in
 
-[src/types/utils/index.ts:83](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/types/utils/index.ts#L83)
+[src/types/utils/index.ts:83](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/types/utils/index.ts#L83)

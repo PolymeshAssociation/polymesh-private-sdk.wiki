@@ -31,4 +31,4 @@
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:33](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L33)
+[src/api/entities/ConfidentialAccount/types.ts:33](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L33)

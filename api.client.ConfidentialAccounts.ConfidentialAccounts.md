@@ -27,7 +27,7 @@ Applies incoming balance to a Confidential Account
 
 #### Defined in
 
-[src/api/client/ConfidentialAccounts.ts:93](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/ConfidentialAccounts.ts#L93)
+[src/api/client/ConfidentialAccounts.ts:93](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/ConfidentialAccounts.ts#L93)
 
 ___
 
@@ -39,7 +39,7 @@ Applies any incoming balance to a Confidential Account
 
 #### Defined in
 
-[src/api/client/ConfidentialAccounts.ts:101](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/ConfidentialAccounts.ts#L101)
+[src/api/client/ConfidentialAccounts.ts:101](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/ConfidentialAccounts.ts#L101)
 
 ___
 
@@ -51,7 +51,7 @@ Create a confidential Account
 
 #### Defined in
 
-[src/api/client/ConfidentialAccounts.ts:85](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/ConfidentialAccounts.ts#L85)
+[src/api/client/ConfidentialAccounts.ts:85](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/ConfidentialAccounts.ts#L85)
 
 ___
 
@@ -63,7 +63,7 @@ Moves funds from one Confidential Account to another Confidential Account belong
 
 #### Defined in
 
-[src/api/client/ConfidentialAccounts.ts:109](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/ConfidentialAccounts.ts#L109)
+[src/api/client/ConfidentialAccounts.ts:109](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/ConfidentialAccounts.ts#L109)
 
 ## Methods
 

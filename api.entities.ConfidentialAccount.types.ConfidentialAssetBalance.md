@@ -19,7 +19,7 @@ encrypted balance
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:19](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L19)
+[src/api/entities/ConfidentialAccount/types.ts:19](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L19)
 
 ___
 
@@ -29,4 +29,4 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:15](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L15)
+[src/api/entities/ConfidentialAccount/types.ts:15](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L15)

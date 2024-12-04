@@ -48,7 +48,7 @@ Affirms a leg of this transaction
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/index.ts:524](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/index.ts#L524)
+[src/api/entities/ConfidentialTransaction/index.ts:524](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/index.ts#L524)
 
 ___
 
@@ -64,7 +64,7 @@ Executes this transaction
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/index.ts:517](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/index.ts#L517)
+[src/api/entities/ConfidentialTransaction/index.ts:517](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/index.ts#L517)
 
 ___
 
@@ -76,7 +76,7 @@ Unique identifier number of the settlement transaction
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/index.ts:84](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/index.ts#L84)
+[src/api/entities/ConfidentialTransaction/index.ts:84](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/index.ts#L84)
 
 ___
 
@@ -88,7 +88,7 @@ Rejects this transaction
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/index.ts:532](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/index.ts#L532)
+[src/api/entities/ConfidentialTransaction/index.ts:532](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/index.ts#L532)
 
 ## Methods
 

@@ -22,7 +22,7 @@ The assets (or their IDs) for this leg of the transaction. Amounts are specified
 
 #### Defined in
 
-[src/api/procedures/types.ts:9](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/procedures/types.ts#L9)
+[src/api/procedures/types.ts:9](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/procedures/types.ts#L9)
 
 ___
 
@@ -34,7 +34,7 @@ Auditors for the transaction leg
 
 #### Defined in
 
-[src/api/procedures/types.ts:21](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/procedures/types.ts#L21)
+[src/api/procedures/types.ts:21](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/procedures/types.ts#L21)
 
 ___
 
@@ -46,7 +46,7 @@ Mediators for the transaction leg
 
 #### Defined in
 
-[src/api/procedures/types.ts:25](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/procedures/types.ts#L25)
+[src/api/procedures/types.ts:25](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/procedures/types.ts#L25)
 
 ___
 
@@ -58,7 +58,7 @@ The account to which the assets will be deposited in
 
 #### Defined in
 
-[src/api/procedures/types.ts:17](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/procedures/types.ts#L17)
+[src/api/procedures/types.ts:17](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/procedures/types.ts#L17)
 
 ___
 
@@ -70,4 +70,4 @@ The account from which the assets will be withdrawn from
 
 #### Defined in
 
-[src/api/procedures/types.ts:13](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/procedures/types.ts#L13)
+[src/api/procedures/types.ts:13](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/procedures/types.ts#L13)

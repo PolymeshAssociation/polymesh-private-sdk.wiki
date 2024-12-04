@@ -19,7 +19,7 @@ number of confidential Assets to be minted
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:36](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L36)
+[src/api/entities/ConfidentialAsset/types.ts:36](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L36)
 
 ___
 
@@ -31,4 +31,4 @@ the asset issuer's Confidential Account to receive the minted Assets
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:40](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L40)
+[src/api/entities/ConfidentialAsset/types.ts:40](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L40)

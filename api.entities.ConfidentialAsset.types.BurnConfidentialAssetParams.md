@@ -20,7 +20,7 @@ number of confidential Assets to be burned
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:47](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L47)
+[src/api/entities/ConfidentialAsset/types.ts:47](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L47)
 
 ___
 
@@ -32,7 +32,7 @@ the asset issuer's Confidential Account to burn the assets from
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:51](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L51)
+[src/api/entities/ConfidentialAsset/types.ts:51](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L51)
 
 ___
 
@@ -44,4 +44,4 @@ proof for the transaction
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/types.ts:55](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/types.ts#L55)
+[src/api/entities/ConfidentialAsset/types.ts:55](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/types.ts#L55)

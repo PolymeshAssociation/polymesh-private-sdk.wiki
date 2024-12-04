@@ -24,4 +24,4 @@ ID of the asset
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:70](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L70)
+[src/api/entities/ConfidentialAsset/index.ts:70](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L70)

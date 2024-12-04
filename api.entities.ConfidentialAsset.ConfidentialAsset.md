@@ -50,7 +50,7 @@ Burn a certain amount of this Confidential Asset in the given `account`
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:183](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L183)
+[src/api/entities/ConfidentialAsset/index.ts:183](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L183)
 
 ___
 
@@ -62,7 +62,7 @@ Freezes all trading for the asset
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:193](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L193)
+[src/api/entities/ConfidentialAsset/index.ts:193](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L193)
 
 ___
 
@@ -74,7 +74,7 @@ Freezes all trading for the asset for the specified account
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:203](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L203)
+[src/api/entities/ConfidentialAsset/index.ts:203](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L203)
 
 ___
 
@@ -86,7 +86,7 @@ ID of the Confidential Asset
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:80](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L80)
+[src/api/entities/ConfidentialAsset/index.ts:80](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L80)
 
 ___
 
@@ -103,7 +103,7 @@ Issue a certain amount of this Confidential Asset in the given `account`
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:174](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L174)
+[src/api/entities/ConfidentialAsset/index.ts:174](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L174)
 
 ___
 
@@ -115,7 +115,7 @@ Enable/disable confidential venue filtering for this Confidential Asset and/or s
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:188](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L188)
+[src/api/entities/ConfidentialAsset/index.ts:188](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L188)
 
 ___
 
@@ -127,7 +127,7 @@ Allows trading to resume for the asset
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:198](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L198)
+[src/api/entities/ConfidentialAsset/index.ts:198](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L198)
 
 ___
 
@@ -139,7 +139,7 @@ Allows trading to resume for the asset for the specified account
 
 #### Defined in
 
-[src/api/entities/ConfidentialAsset/index.ts:208](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAsset/index.ts#L208)
+[src/api/entities/ConfidentialAsset/index.ts:208](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAsset/index.ts#L208)
 
 ## Methods
 

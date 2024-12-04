@@ -33,7 +33,7 @@ A set of methods for managing confidential Accounts
 
 #### Defined in
 
-[src/api/client/Polymesh.ts:95](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/Polymesh.ts#L95)
+[src/api/client/Polymesh.ts:95](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/Polymesh.ts#L95)
 
 ___
 
@@ -45,7 +45,7 @@ A set of methods for interacting with Confidential Assets
 
 #### Defined in
 
-[src/api/client/Polymesh.ts:85](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/Polymesh.ts#L85)
+[src/api/client/Polymesh.ts:85](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/Polymesh.ts#L85)
 
 ___
 
@@ -57,7 +57,7 @@ A set of methods for exchanging confidential Assets
 
 #### Defined in
 
-[src/api/client/Polymesh.ts:90](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/Polymesh.ts#L90)
+[src/api/client/Polymesh.ts:90](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/Polymesh.ts#L90)
 
 ___
 
@@ -73,7 +73,7 @@ PublicPolymesh.identities
 
 #### Defined in
 
-[src/api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/Polymesh.ts#L100)
+[src/api/client/Polymesh.ts:100](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/Polymesh.ts#L100)
 
 ## Methods
 

@@ -22,7 +22,7 @@ The auditors for the leg, grouped by asset they are auditors for. Note: the same
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:26](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L26)
+[src/api/entities/ConfidentialTransaction/types.ts:26](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L26)
 
 ___
 
@@ -32,7 +32,7 @@ ___
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:14](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L14)
+[src/api/entities/ConfidentialTransaction/types.ts:14](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L14)
 
 ___
 
@@ -44,7 +44,7 @@ List of mediator Identities
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:30](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L30)
+[src/api/entities/ConfidentialTransaction/types.ts:30](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L30)
 
 ___
 
@@ -56,7 +56,7 @@ the receiver Confidential Account
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:22](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L22)
+[src/api/entities/ConfidentialTransaction/types.ts:22](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L22)
 
 ___
 
@@ -68,4 +68,4 @@ the sender Confidential Account
 
 #### Defined in
 
-[src/api/entities/ConfidentialTransaction/types.ts:18](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialTransaction/types.ts#L18)
+[src/api/entities/ConfidentialTransaction/types.ts:18](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialTransaction/types.ts#L18)

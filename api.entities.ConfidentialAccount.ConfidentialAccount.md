@@ -39,7 +39,7 @@ Public key of the confidential Account. Serves as an identifier
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/index.ts:65](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/index.ts#L65)
+[src/api/entities/ConfidentialAccount/index.ts:65](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/index.ts#L65)
 
 ## Methods
 

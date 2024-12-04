@@ -18,4 +18,4 @@ Public key of the ElGamal key pair
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:11](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L11)
+[src/api/entities/ConfidentialAccount/types.ts:11](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L11)

@@ -25,7 +25,7 @@ Create a Confidential Venue under the ownership of the signing Identity
 
 #### Defined in
 
-[src/api/client/ConfidentialSettlements.ts:30](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/client/ConfidentialSettlements.ts#L30)
+[src/api/client/ConfidentialSettlements.ts:30](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/client/ConfidentialSettlements.ts#L30)
 
 ## Methods
 

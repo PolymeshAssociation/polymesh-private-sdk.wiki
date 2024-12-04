@@ -19,7 +19,7 @@ Confidential Account (or the public key of the ElGamal key pair) to which the in
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:26](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L26)
+[src/api/entities/ConfidentialAccount/types.ts:26](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L26)
 
 ___
 
@@ -31,4 +31,4 @@ Confidential Asset whose balance is to be applied
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:30](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L30)
+[src/api/entities/ConfidentialAccount/types.ts:30](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L30)

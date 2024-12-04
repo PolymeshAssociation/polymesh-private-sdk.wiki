@@ -20,7 +20,7 @@ Encrypted amount that was applied
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:60](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L60)
+[src/api/entities/ConfidentialAccount/types.ts:60](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L60)
 
 ___
 
@@ -32,7 +32,7 @@ Confidential Asset whose balance has been applied
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:56](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L56)
+[src/api/entities/ConfidentialAccount/types.ts:56](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L56)
 
 ___
 
@@ -44,4 +44,4 @@ Encrypted balance after the `amount` was applied
 
 #### Defined in
 
-[src/api/entities/ConfidentialAccount/types.ts:64](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/dd40dc5f/src/api/entities/ConfidentialAccount/types.ts#L64)
+[src/api/entities/ConfidentialAccount/types.ts:64](https://github.com/PolymeshAssociation/polymesh-private-sdk/blob/297c67ce/src/api/entities/ConfidentialAccount/types.ts#L64)
